@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="stylesheet" href="css/02selectores.css">
+	<title>Selectores</title>
+</head>
+<body>
+	<h1 class="center">selectores </h1>
+     <h2>selectores sencillos</h2>
+     <h3 class="t3 center">1.selector de universal</h3>
+     <p >class="parrafo bold center">selecciona todos los elementos del documento web,se representa por <span class="parrafo bold">*</span></p>
+
+     <h3 class="t3 center ">2.selectores de tipo elemento</h3>
+     <p>es el selector mas sencillo ya que simplemente es una etiqueta de html</p>
+
+     <h3 class="t3 center">selector de clase</h3>
+     <p>una clase un atributo de un elemento o etiqueta de html o xml. este es el mas recomendado para dar estilo ya que puede ser reutilizado</p>
+
+     <h3 id="selectorId">selector por id</h3>
+     <p> un id es un itributo de un elemento o etiqueta d ehtml o xml. su uso es mas recomendado para js ya que no ouede ser reutilizadoen css</p>
+
+     <p>para este tipo de selectores hay mas de un selector combinado </p>
+     <h2>SELECTORES COMPUESTOS </h2>
+     <h3 class="tSelecA">selectores agrupados</h3>
+     <p class="pSA"> todos los selectores estam agrupados por el caracter <span class="t3">,</span></p>
+     --------
+      <h2>SELECTORES DESCENDIENTES</h2>
+      <h3>hijo directo > </h3>
+    <div class="contenedor" >
+      <p>esta es un parrafo hijo directo  </p>
+         <div>
+      <p>este es un parrafo nieto </p>
+        </div> 
+   </div>
+
+   <h3 class="hermsig">hermano siguiente +</h3>
+   <p>este parrafo sera afectado</p>
+   <p>este parrafo no sera afectado</p>
+
+   <h3 class="hermanossig">hermanos siguientes~</h3>
+   <p>este parrafo sera afectado </p>
+   <p> este parrafo tambien sera afectado</p>
+   <p>este tambien sera afectado</p>
+
+   <h2>SELECTORES DE ATRIBUTO (sencillos)</h2>
+   <h3>selectores de atributo valor</h3>
+  <a href="multimedia.html">multimedia</a>
+  <a href="img.html">imagen</a>
+   <h3>selectores de atributo </h3>
+    <img src="img/novia.jpeg" alt="logo">
+    <img src="img/novia.jpeg" alt="logo2">
+
+    <h2>CON COMODIN</h2>
+    <h3>empieza con [atributo^="valor"]</h3>
+    <p id="user1">usuario primero</p>
+    <p id="user2">usuario ultimo</p>
+    <p id="admin1">admin 1</p>
+    <h3>termina con [atributo$="valor"]</h3>
+    <div class="caja caja juguetes"> caja juquetes </div>
+    <div class="caja ropa"> caja ropa</div>
+    <div class="guardador"> guardador</div>
+
+
+    <h3>contiene [atributo*="valor"]</h3>
+    <p class="etiqueta grande rojo">texto 1</p>
+    <p class="etiqueta azu claro">texto 2</p>
+    <p class="nota importante">texto 3</p>
+
+
+    <h3>contiene (separado por espacios)[atributo~="valor"]</h3>
+    <p class="texto grande azul">texto grande azul</p>
+    <p class="texto grande rojo">texto grande rojo</p>
+    <p class="texto chico azul"> texto chico azul</p>
+
+    <h3> empieza con(mas un guion)[atributo]="valor" </h3>
+    <p class="es"> hola en español</p>
+    <p class="es-MX">hola en español (mexico)</p>
+    <p class="en"> hello in english</p>
+
+
+
+
+
+
+</body>
+</html>

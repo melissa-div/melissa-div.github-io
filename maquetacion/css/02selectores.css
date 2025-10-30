@@ -1,0 +1,101 @@
+/*SELECTORES SENCILLOS*/
+/*selector universal*/
+*{
+
+	color: green;
+	margin: .5em;
+	padding: .3em;
+}
+/* selector de tipo elemento  */
+ body{
+ 	background-color: black;
+ }
+ h1{
+	background-color: deepskyblue;
+	color: black;
+}
+p{
+	background-color: tomato;
+	color: black; 
+}
+/* selector de clase */
+
+.t3{
+
+	background-color: deeppink;
+	color:white;
+}
+.center{
+	text-align: center;
+}
+.parrafo{
+	background-color: dodgerblue;
+	color: bisque;
+}
+.bold{
+	font-weight: bold;
+}
+#selectorId{
+	background-color:lime;
+	color: blue;
+}
+	/*SELECTORES COMPUESTOS*/
+	/*selector agrupados*/
+
+	.TselectA,pSA{
+		color: blue
+	}
+	/* selector hijo directo */
+
+.contenedor>p{
+
+	color: blue;
+	background-color: aqua;
+}
+/* selector hermano siguiente */
+.hermsig+p{
+	color: aqua;
+	background-color: white;
+}
+/* selector hermanos siguientes*/
+.hermanossig~p{
+
+	color: bisque;
+	background-color: deeppink;
+}
+
+/* SELECTORES DE ATRIBUTO*/
+/* selectores de atributo valor*/
+
+a[href="multimedia.html"]{
+	color: deeppink;
+}
+/*  selectores de atributo */
+img[alt]{
+	border: 3px solid blue;
+}
+/*  selectores empieza con [atributo^="valor"]*/
+p[id^="user"]{
+	color:blueviolet;
+}
+/* termina con [atributo$="valor"] */
+div[class$="juguetes"]{
+	color: green;
+	background-color: white;
+}
+/*  contiene [atributo*="valor"] */
+p[class*=etiq]{
+	font-weight:bold;
+	color: black;
+	background-color: white;
+}
+/*  contiene (separado por espacios)[atributo~="valor"] */
+p[class~="azul"]{
+	color: red;
+	background-color:aqua;
+}
+/* empieza con(mas un guion)[atributo]="valor" */
+p [class|="en"]{
+	color: white;
+	background-color: aqua;
+}

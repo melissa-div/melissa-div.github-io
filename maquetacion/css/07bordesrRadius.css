@@ -1,0 +1,41 @@
+.box{
+
+	box-sizing: border-box;
+	background-color:tomato;
+	width: 200px;
+	height: 200px;
+	margin-bottom: 20px;
+	margin: auto;
+	margin-left: auto;
+	margin-right: auto;
+
+}
+.box-1{
+	border-top-left-radius:50px ;
+	border-top-right-radius:100px  ;
+	border-bottom-right-radius: 80px ;
+	border-bottom-left-radius: 20px;
+}
+.box-2{
+	border-top-left-radius:50px 100px;
+	border-top-right-radius:100px  ;
+	border-bottom-right-radius: 80px ;
+	border-bottom-left-radius: 20px;
+}
+.box-3{
+	width: 400px;
+	height: 400px;
+
+}
+/*.box-3{
+
+	border-radius: 50% 100% 30% 200%/100% 50% 80% 60%;
+
+}*/
+.box-4{
+	border-radius: 50%;
+	background-color: deeppink;
+	margin-left: 50%;
+
+
+}
